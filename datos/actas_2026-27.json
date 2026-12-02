@@ -1,0 +1,4381 @@
+{
+ "formato": "actas-fex-v1",
+ "temporada": "2026-2027",
+ "competicion": "LIGA ALMA - PRIMERA DIVISIÓN EXTREMEÑA (GRUPO ALMA #5)",
+ "equipo": "C.D. BADAJOZ B",
+ "fuente": "fexfutbol.com",
+ "partidos": [
+  {
+   "jornada": 1,
+   "fecha": "2026-09-13",
+   "hora": "12:30",
+   "local": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+   "visitante": "C.D. BADAJOZ B",
+   "arbitros": [
+    {
+     "rol": "Árbitro",
+     "nombre": "LUNAR PAREDES, JORGE"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "GONZALEZ PAREJO, PABLO"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "VINAGRE GOMEZ, IVAN"
+    }
+   ],
+   "goles": [
+    {
+     "minuto": "37'",
+     "jugador": "WOJCIK KOSELA, ADRIAN",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "38'",
+     "jugador": "SCALISE MARTINEZ, DANNEL",
+     "tipo": "gol"
+    }
+   ],
+   "equipos": [
+    {
+     "nombre": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+     "titulares": [
+      {
+       "dorsal": 13,
+       "nombre": "GUILLEN CONTRERAS, ALEJANDRO"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "MUÑOZ BARRIENTOS, FRANCISCO JOSE"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "GARCIA RIVERO, CESAR"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "MARTINEZ MEJIAS, FRANCISCO JOSÉ"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "WOJCIK KOSELA, ADRIAN"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "SANCHEZ FRANCO, JUAN JOSE"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "CALLEJAS CASTRO, SANTIAGO"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "TORINO GUILLEN, JORGE"
+      },
+      {
+       "dorsal": 21,
+       "nombre": "NAVARRO MOLINA, AGUSTIN"
+      },
+      {
+       "dorsal": 22,
+       "nombre": "RIVAS HERNANDEZ, ANDRES FELIPE"
+      },
+      {
+       "dorsal": 27,
+       "nombre": "SCALISE MARTINEZ, DANNEL"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 1,
+       "nombre": "CANONICO CANCHADO, ALVARO"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "WATANABE, MASAKI"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "GIL MARTINEZ, LUIS"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "KOLO, SHOLA OLUWAFEMI"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "HIDALGO PULIDO, PABLO"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "FERRER LOPEZ, RAFAEL DE JESUS"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "SALGUERO DIAZ, ATAULFO"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Campo",
+       "nombre": "SERRANO CABEZA, JUAN FRANCISCO"
+      },
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "SERRANO CABEZA, JUAN FRANCISCO"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "No presenta"
+      },
+      {
+       "cargo": "ENCARGADO DE MATERIAL",
+       "nombre": "PARRILLA CALDERA, JORGE RAMON"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "66'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "FERRER LOPEZ, RAFAEL DE JESUS"
+       },
+       "sale": {
+        "dorsal": 21,
+        "nombre": "NAVARRO MOLINA, AGUSTIN"
+       }
+      },
+      {
+       "minuto": "76'",
+       "entra": {
+        "dorsal": 11,
+        "nombre": "KOLO, SHOLA OLUWAFEMI"
+       },
+       "sale": {
+        "dorsal": 27,
+        "nombre": "SCALISE MARTINEZ, DANNEL"
+       }
+      },
+      {
+       "minuto": "80'",
+       "entra": {
+        "dorsal": 2,
+        "nombre": "WATANABE, MASAKI"
+       },
+       "sale": {
+        "dorsal": 14,
+        "nombre": "CALLEJAS CASTRO, SANTIAGO"
+       }
+      },
+      {
+       "minuto": "87'",
+       "entra": {
+        "dorsal": 20,
+        "nombre": "SALGUERO DIAZ, ATAULFO"
+       },
+       "sale": {
+        "dorsal": 9,
+        "nombre": "WOJCIK KOSELA, ADRIAN"
+       }
+      },
+      {
+       "minuto": "90+4'",
+       "entra": {
+        "dorsal": 4,
+        "nombre": "GIL MARTINEZ, LUIS"
+       },
+       "sale": {
+        "dorsal": 6,
+        "nombre": "GARCIA RIVERO, CESAR"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "41'",
+       "jugador": "SANCHEZ FRANCO, JUAN JOSE",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "56'",
+       "jugador": "NAVARRO MOLINA, AGUSTIN",
+       "tipo": "amarilla"
+      }
+     ]
+    },
+    {
+     "nombre": "C.D. BADAJOZ B",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "MORALES ROLDÁN, IVAN"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "FEIJOO MAGNO, ANER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "ROCO BERMEJO, JAIME"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "SANCHEZ VIVAS, SERGIO"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "CARDENAS TITOS, ADRIÁN FELIPE"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "GALAPERO BERMEJO, MARTIN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "CALLES DIAZ, DAVID"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "OLLERO GÓMEZ, PABLO"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "MUGA UTRERO, FRANCISCO"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 12,
+       "nombre": "SANCHEZ USURELU, DAVID"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "OCAÑA FALERO, JAVIER"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "DELGADO GONZALEZ, CARLOS"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "SABALA DE LOS SANTOS, LUIS ALBERTO"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "MANSILLA, AQUILES VALENTIN"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "TAMUDO SILVA, RAUL"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "MATITO CALDERON, DANIEL"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "GASPERINI, GUSTAVO FRANCISCO"
+      },
+      {
+       "dorsal": 24,
+       "nombre": "TORRES CORTES, MIGUEL ANGEL"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "RIVAS NANITA, ADRIAN"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "MEDINA RIOS, NICOLAS ESTEBAN"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "NUÑEZ GARCIA, RICARDO"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 17,
+        "nombre": "MANSILLA, AQUILES VALENTIN"
+       },
+       "sale": {
+        "dorsal": 11,
+        "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+       }
+      },
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "TAMUDO SILVA, RAUL"
+       },
+       "sale": {
+        "dorsal": 9,
+        "nombre": "MUGA UTRERO, FRANCISCO"
+       }
+      },
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 15,
+        "nombre": "DELGADO GONZALEZ, CARLOS"
+       },
+       "sale": {
+        "dorsal": 5,
+        "nombre": "CARDENAS TITOS, ADRIÁN FELIPE"
+       }
+      },
+      {
+       "minuto": "67'",
+       "entra": {
+        "dorsal": 16,
+        "nombre": "SABALA DE LOS SANTOS, LUIS ALBERTO"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+       }
+      },
+      {
+       "minuto": "82'",
+       "entra": {
+        "dorsal": 12,
+        "nombre": "SANCHEZ USURELU, DAVID"
+       },
+       "sale": {
+        "dorsal": 2,
+        "nombre": "FEIJOO MAGNO, ANER"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "44'",
+       "jugador": "CARDENAS TITOS, ADRIÁN FELIPE",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "54'",
+       "jugador": "ANTUNEZ MADRIGAL, FRANCISCO",
+       "tipo": "amarilla"
+      }
+     ]
+    }
+   ],
+   "estadio": "MUNICIPAL DE LA GARROVILLA",
+   "ciudad": "Garrovilla (La)"
+  },
+  {
+   "jornada": 2,
+   "fecha": "2026-09-19",
+   "hora": "19:00",
+   "local": "C.D. BADAJOZ B",
+   "visitante": "A.D. LOBON",
+   "arbitros": [
+    {
+     "rol": "Árbitro",
+     "nombre": "GOMEZ BELMONTE, JORGE"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "SABIDO SERRANO, JOSE MANUEL"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "CHAVES FUENTES, DAVID"
+    }
+   ],
+   "goles": [
+    {
+     "minuto": "7'",
+     "jugador": "MUGA UTRERO, FRANCISCO",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "33'",
+     "jugador": "GERMAN MORENO, JUAN",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "65'",
+     "jugador": "CALLES DIAZ, DAVID",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "78'",
+     "jugador": "SABALA DE LOS SANTOS, LUIS ALBERTO",
+     "tipo": "gol"
+    }
+   ],
+   "equipos": [
+    {
+     "nombre": "C.D. BADAJOZ B",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "TORRES CORTES, MIGUEL ANGEL"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "FEIJOO MAGNO, ANER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "ROCO BERMEJO, JAIME"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "CARDENAS TITOS, ADRIÁN FELIPE"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "GASPERINI, GUSTAVO FRANCISCO"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "GALAPERO BERMEJO, MARTIN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "TAMUDO SILVA, RAUL"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "OLLERO GÓMEZ, PABLO"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "MUGA UTRERO, FRANCISCO"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "CALLES DIAZ, DAVID"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 24,
+       "nombre": "MORALES ROLDÁN, IVAN"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "SANCHEZ USURELU, DAVID"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "OCAÑA FALERO, JAVIER"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "EXPOSITO SANCHEZ, MIGUEL"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "SABALA DE LOS SANTOS, LUIS ALBERTO"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "DELGADO GONZALEZ, CARLOS"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "MATITO CALDERON, DANIEL"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "GONZALEZ CALVO, JUAN JOSE"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Campo",
+       "nombre": "RIVAS NANITA, ROBERTO"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "MEDINA RIOS, NICOLAS ESTEBAN"
+      },
+      {
+       "cargo": "ENTRENADOR AUXILIAR",
+       "nombre": "NUÑEZ GARCIA, RICARDO"
+      },
+      {
+       "cargo": "DELEGADO EQUIPO",
+       "nombre": "RIVAS NANITA, ADRIAN"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "62'",
+       "entra": {
+        "dorsal": 20,
+        "nombre": "GONZALEZ CALVO, JUAN JOSE"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "TAMUDO SILVA, RAUL"
+       }
+      },
+      {
+       "minuto": "62'",
+       "entra": {
+        "dorsal": 16,
+        "nombre": "SABALA DE LOS SANTOS, LUIS ALBERTO"
+       },
+       "sale": {
+        "dorsal": 9,
+        "nombre": "MUGA UTRERO, FRANCISCO"
+       }
+      },
+      {
+       "minuto": "71'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+       },
+       "sale": {
+        "dorsal": 2,
+        "nombre": "FEIJOO MAGNO, ANER"
+       }
+      },
+      {
+       "minuto": "85'",
+       "entra": {
+        "dorsal": 12,
+        "nombre": "SANCHEZ USURELU, DAVID"
+       },
+       "sale": {
+        "dorsal": 3,
+        "nombre": "ROCO BERMEJO, JAIME"
+       }
+      },
+      {
+       "minuto": "88'",
+       "entra": {
+        "dorsal": 14,
+        "nombre": "OCAÑA FALERO, JAVIER"
+       },
+       "sale": {
+        "dorsal": 6,
+        "nombre": "GALAPERO BERMEJO, MARTIN"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "67'",
+       "jugador": "GALAPERO BERMEJO, MARTIN",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "84'",
+       "jugador": "SABALA DE LOS SANTOS, LUIS ALBERTO",
+       "tipo": "amarilla"
+      }
+     ]
+    },
+    {
+     "nombre": "A.D. LOBON",
+     "titulares": [
+      {
+       "dorsal": 17,
+       "nombre": "CALDITO BOTELLO, JORGE"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "DEL VIEJO MORENO, VICTOR"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "AIMOLA, AKINOLA OSIGBELIMU"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "CAMARA DRABO, OUMAR"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "MERINO SOUSA, SAMUEL"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "NAVIA CARVAJAL, MARIO"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "SANDEZ SAEZ, AARON"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "GERMAN MORENO, JUAN"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "RODRIGUEZ MORALES, HUGO"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "SANCHEZ TORRES, ALEJANDRO"
+      },
+      {
+       "dorsal": 24,
+       "nombre": "ALCALA TRIGO, MANUEL"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 1,
+       "nombre": "RAMIREZ SANTIAGO, JAIME"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "NOGALES MAGHRAOUI, ISMAEL LUIS"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "UDOH, OWEN TEGA"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "FORERO VERGARA, WILMER ALEJANDRO"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "SANDOVAL MURILLO, ANDRES ALEJANDRO"
+      },
+      {
+       "dorsal": 21,
+       "nombre": "ALVAREZ GRAGERA, JOSE MANUEL"
+      },
+      {
+       "dorsal": 28,
+       "nombre": "SALAZAR VARGAS, JOSE MARIA"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "Entrenador",
+       "nombre": "QUINTERO BUENO, DIEGO"
+      },
+      {
+       "cargo": "ENCARGADO DE MATERIAL",
+       "nombre": "NOGUES CORVO, BORJA"
+      },
+      {
+       "cargo": "AYUDANTE SANITARIO",
+       "nombre": "DEL AGUILA ALVAREZ, JOSE ANTONIO"
+      },
+      {
+       "cargo": "PREPARADOR FISICO",
+       "nombre": "ARIAS SANCHEZ, JUAN ANDRES"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "55'",
+       "entra": {
+        "dorsal": 2,
+        "nombre": "NOGALES MAGHRAOUI, ISMAEL LUIS"
+       },
+       "sale": {
+        "dorsal": 5,
+        "nombre": "CAMARA DRABO, OUMAR"
+       }
+      },
+      {
+       "minuto": "71'",
+       "entra": {
+        "dorsal": 9,
+        "nombre": "UDOH, OWEN TEGA"
+       },
+       "sale": {
+        "dorsal": 4,
+        "nombre": "AIMOLA, AKINOLA OSIGBELIMU"
+       }
+      },
+      {
+       "minuto": "78'",
+       "entra": {
+        "dorsal": 19,
+        "nombre": "SANDOVAL MURILLO, ANDRES ALEJANDRO"
+       },
+       "sale": {
+        "dorsal": 3,
+        "nombre": "DEL VIEJO MORENO, VICTOR"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "19'",
+       "jugador": "SANDEZ SAEZ, AARON",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "35'",
+       "jugador": "ALCALA TRIGO, MANUEL",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "47'",
+       "jugador": "CAMARA DRABO, OUMAR",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "61'",
+       "jugador": "ALCALA TRIGO, MANUEL",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "80'",
+       "jugador": "NAVIA CARVAJAL, MARIO",
+       "tipo": "amarilla"
+      }
+     ]
+    }
+   ],
+   "estadio": "CAMPO FEDERATIVO DE SAN ROQUE",
+   "ciudad": "Badajoz"
+  },
+  {
+   "jornada": 3,
+   "fecha": "2026-09-27",
+   "hora": "12:15",
+   "local": "A.D. VILLAR DEL REY INDUSTRIAL A",
+   "visitante": "C.D. BADAJOZ B",
+   "arbitros": [
+    {
+     "rol": "Árbitro",
+     "nombre": "DONOSO MANGAS, RAUL"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "DIONISIO ANDRADA, ANTONIO JESUS"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "SANCHEZ BERNAL, PABLO"
+    }
+   ],
+   "goles": [
+    {
+     "minuto": "51'",
+     "jugador": "CARDENAS TITOS, ADRIÁN FELIPE",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "61'",
+     "jugador": "GASPERINI, GUSTAVO FRANCISCO",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "75'",
+     "jugador": "ANTUNEZ MADRIGAL, FRANCISCO",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "83'",
+     "jugador": "SANTOS HURTADO, ALEXIS",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "89'",
+     "jugador": "ANTUNEZ PIRIZ, HUGO",
+     "tipo": "gol"
+    }
+   ],
+   "equipos": [
+    {
+     "nombre": "A.D. VILLAR DEL REY INDUSTRIAL A",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "PRECIADO PIÑANA, ALFONSO"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "BECERRA MANZANO, CARLOS"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "DOMINGUEZ BORREGA, JUAN ANTONIO"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "MEDINA PAREJO, DAVID"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "CUMPLIDO PACHON, FRANCISCO"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "BARROSO JAEN, AARON"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "SANTOS HURTADO, ALEXIS"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "BASTIDAS SERRANO, JUAN DAVID"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "PELAEZ VENTURA, DAVID ALEJANDRO"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "BLANCO BRAVO, MARCOS"
+      },
+      {
+       "dorsal": 23,
+       "nombre": "ARIAS MONTERO, ALEJANDRO"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 25,
+       "nombre": "CARBALLO HERNANDEZ, JOAQUIN"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "GONZALEZ GARCIA, DAVID"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "GARCIA MIÑO, CARLOS"
+      },
+      {
+       "dorsal": 13,
+       "nombre": "DIALLO, MOHAMED"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "VINAGRE CUEVAS, YOEL"
+      },
+      {
+       "dorsal": 21,
+       "nombre": "ANTUNEZ PIRIZ, HUGO"
+      },
+      {
+       "dorsal": 22,
+       "nombre": "RIVERA SALGADO, RAUL"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Campo",
+       "nombre": "PARDO PRIOR, EDUARDO"
+      },
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "VARA VICENTE, ISIDORO"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "RIVERA VEGA, FELIX PEDRO"
+      },
+      {
+       "cargo": "ENCARGADO DE MATERIAL",
+       "nombre": "SOTO DIEZ, AGUSTIN"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "57'",
+       "entra": {
+        "dorsal": 21,
+        "nombre": "ANTUNEZ PIRIZ, HUGO"
+       },
+       "sale": {
+        "dorsal": 18,
+        "nombre": "PELAEZ VENTURA, DAVID ALEJANDRO"
+       }
+      },
+      {
+       "minuto": "57'",
+       "entra": {
+        "dorsal": 22,
+        "nombre": "RIVERA SALGADO, RAUL"
+       },
+       "sale": {
+        "dorsal": 23,
+        "nombre": "ARIAS MONTERO, ALEJANDRO"
+       }
+      },
+      {
+       "minuto": "62'",
+       "entra": {
+        "dorsal": 8,
+        "nombre": "GARCIA MIÑO, CARLOS"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "BARROSO JAEN, AARON"
+       }
+      },
+      {
+       "minuto": "68'",
+       "entra": {
+        "dorsal": 3,
+        "nombre": "GONZALEZ GARCIA, DAVID"
+       },
+       "sale": {
+        "dorsal": 20,
+        "nombre": "BLANCO BRAVO, MARCOS"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "45'",
+       "jugador": "CUMPLIDO PACHON, FRANCISCO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "50'",
+       "jugador": "BARROSO JAEN, AARON",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "55'",
+       "jugador": "ARIAS MONTERO, ALEJANDRO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "59'",
+       "jugador": "MEDINA PAREJO, DAVID",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "59'",
+       "jugador": "MEDINA PAREJO, DAVID",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "65'",
+       "jugador": "BASTIDAS SERRANO, JUAN DAVID",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "90'+3",
+       "jugador": "GONZALEZ GARCIA, DAVID",
+       "tipo": "roja"
+      }
+     ]
+    },
+    {
+     "nombre": "C.D. BADAJOZ B",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "MORALES ROLDÁN, IVAN"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "FEIJOO MAGNO, ANER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "ROCO BERMEJO, JAIME"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "CARDENAS TITOS, ADRIÁN FELIPE"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "GASPERINI, GUSTAVO FRANCISCO"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "GALAPERO BERMEJO, MARTIN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "TAMUDO SILVA, RAUL"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "RAMOS SANTOS, RUBEN"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "CALLES DIAZ, DAVID"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "OLLERO GÓMEZ, PABLO"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "GONZALEZ CALVO, JUAN JOSE"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 24,
+       "nombre": "TORRES CORTES, MIGUEL ANGEL"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "SANCHEZ USURELU, DAVID"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "MATITO CALDERON, DANIEL"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "DELGADO GONZALEZ, CARLOS"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "MENDEZ GIL, ADRIAN"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "OCAÑA FALERO, JAVIER"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "MUGA UTRERO, FRANCISCO"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "RIVAS NANITA, ADRIAN"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "MEDINA RIOS, NICOLAS ESTEBAN"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "NUÑEZ GARCIA, RICARDO"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 20,
+        "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "TAMUDO SILVA, RAUL"
+       }
+      },
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 19,
+        "nombre": "MUGA UTRERO, FRANCISCO"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "OLLERO GÓMEZ, PABLO"
+       }
+      },
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 16,
+        "nombre": "MENDEZ GIL, ADRIAN"
+       },
+       "sale": {
+        "dorsal": 2,
+        "nombre": "FEIJOO MAGNO, ANER"
+       }
+      },
+      {
+       "minuto": "67'",
+       "entra": {
+        "dorsal": 17,
+        "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+       },
+       "sale": {
+        "dorsal": 11,
+        "nombre": "GONZALEZ CALVO, JUAN JOSE"
+       }
+      },
+      {
+       "minuto": "87'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "OCAÑA FALERO, JAVIER"
+       },
+       "sale": {
+        "dorsal": 8,
+        "nombre": "RAMOS SANTOS, RUBEN"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "23'",
+       "jugador": "OLLERO GÓMEZ, PABLO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "90'+4",
+       "jugador": "MENDEZ GIL, ADRIAN",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "90'",
+       "jugador": "GASPERINI, GUSTAVO FRANCISCO",
+       "tipo": "amarilla"
+      }
+     ]
+    }
+   ],
+   "estadio": "MUNICIPAL DE VIILAR DEL REY LAS CRUCITAS",
+   "ciudad": "Villar Del Rey"
+  },
+  {
+   "jornada": 4,
+   "fecha": "2026-10-04",
+   "hora": "12:00",
+   "local": "C.D. BADAJOZ B",
+   "visitante": "A.D. OBANDINA",
+   "arbitros": [
+    {
+     "rol": "Árbitro",
+     "nombre": "MORENO ALVAREZ, AITOR"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "BAZAGA VADILLO, MARTA"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "PUGA GARRIDO, PEDRO"
+    }
+   ],
+   "goles": [
+    {
+     "minuto": "4'",
+     "jugador": "EZIKE, JOHN OLUCHUKWU",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "50'",
+     "jugador": "GONZALEZ CALVO, JUAN JOSE",
+     "tipo": "gol"
+    }
+   ],
+   "equipos": [
+    {
+     "nombre": "C.D. BADAJOZ B",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "TORRES CORTES, MIGUEL ANGEL"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "FEIJOO MAGNO, ANER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "SANCHEZ USURELU, DAVID"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "CARDENAS TITOS, ADRIÁN FELIPE"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "GASPERINI, GUSTAVO FRANCISCO"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "GALAPERO BERMEJO, MARTIN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "MUGA UTRERO, FRANCISCO"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "RAMOS SANTOS, RUBEN"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "MENDEZ GIL, ADRIAN"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "CALLES DIAZ, DAVID"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 24,
+       "nombre": "MORALES ROLDÁN, IVAN"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "ROCO BERMEJO, JAIME"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "OCAÑA FALERO, JAVIER"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "DELGADO GONZALEZ, CARLOS"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "GONZALEZ CALVO, JUAN JOSE"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "GORDILLO CALZADO, JUAN JOSE"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "TAMUDO SILVA, RAUL"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "OLLERO GÓMEZ, PABLO"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Campo",
+       "nombre": "RIVAS NANITA, ROBERTO"
+      },
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "RIVAS NANITA, ADRIAN"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "MEDINA RIOS, NICOLAS ESTEBAN"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "NUÑEZ GARCIA, RICARDO"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "44'",
+       "entra": {
+        "dorsal": 20,
+        "nombre": "OLLERO GÓMEZ, PABLO"
+       },
+       "sale": {
+        "dorsal": 6,
+        "nombre": "GALAPERO BERMEJO, MARTIN"
+       }
+      },
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 16,
+        "nombre": "GONZALEZ CALVO, JUAN JOSE"
+       },
+       "sale": {
+        "dorsal": 3,
+        "nombre": "SANCHEZ USURELU, DAVID"
+       }
+      },
+      {
+       "minuto": "75'",
+       "entra": {
+        "dorsal": 17,
+        "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "MUGA UTRERO, FRANCISCO"
+       }
+      },
+      {
+       "minuto": "80'",
+       "entra": {
+        "dorsal": 19,
+        "nombre": "TAMUDO SILVA, RAUL"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "63'",
+       "jugador": "MUGA UTRERO, FRANCISCO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "65'",
+       "jugador": "CALLES DIAZ, DAVID",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "68'",
+       "jugador": "GASPERINI, GUSTAVO FRANCISCO",
+       "tipo": "amarilla"
+      }
+     ]
+    },
+    {
+     "nombre": "A.D. OBANDINA",
+     "titulares": [
+      {
+       "dorsal": 25,
+       "nombre": "HISADO MORGADO, JULIAN"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "EZIKE, JOHN OLUCHUKWU"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "DIALLO, FODE"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "PARRA CARRILLO, FRANCISCO JAVIER"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "MELITON HERNANDEZ, ISMAEL"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "TOURAY, SANKUNG"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "YABANI, EMMANUEL ADJASEFIO"
+      },
+      {
+       "dorsal": 22,
+       "nombre": "MENDEZ QUINTALES, LORENZO"
+      },
+      {
+       "dorsal": 23,
+       "nombre": "MELITON MAÑERO, FERNANDO"
+      },
+      {
+       "dorsal": 24,
+       "nombre": "CHINABU, DENIS EMEKA"
+      },
+      {
+       "dorsal": 30,
+       "nombre": "JAEN VADILLO, FERNANDO"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 1,
+       "nombre": "LOPEZ IGLESIAS, CARLOS"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "MELITON LUCAS, ABEL"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "CANDEIAS BONITO, JOAO BAPTISTA"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "DE ANDRADE FAVARO, JOAO VITOR"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "NGWA, DIVINE NEBA"
+      },
+      {
+       "dorsal": 27,
+       "nombre": "HISADO SANZ, ALEJANDRO"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "SALGADO JAEN, ILDEFONSO"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "DOS SANTOS CALAÇA, MARCO PAULO"
+      },
+      {
+       "cargo": "ENCARGADO DE MATERIAL",
+       "nombre": "JAEN MARTIN, FERNANDO"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "72'",
+       "entra": {
+        "dorsal": 16,
+        "nombre": "NGWA, DIVINE NEBA"
+       },
+       "sale": {
+        "dorsal": 30,
+        "nombre": "JAEN VADILLO, FERNANDO"
+       }
+      },
+      {
+       "minuto": "78'",
+       "entra": {
+        "dorsal": 27,
+        "nombre": "HISADO SANZ, ALEJANDRO"
+       },
+       "sale": {
+        "dorsal": 15,
+        "nombre": "MELITON HERNANDEZ, ISMAEL"
+       }
+      },
+      {
+       "minuto": "85'",
+       "entra": {
+        "dorsal": 2,
+        "nombre": "MELITON LUCAS, ABEL"
+       },
+       "sale": {
+        "dorsal": 22,
+        "nombre": "MENDEZ QUINTALES, LORENZO"
+       }
+      },
+      {
+       "minuto": "85'",
+       "entra": {
+        "dorsal": 3,
+        "nombre": "CANDEIAS BONITO, JOAO BAPTISTA"
+       },
+       "sale": {
+        "dorsal": 20,
+        "nombre": "YABANI, EMMANUEL ADJASEFIO"
+       }
+      },
+      {
+       "minuto": "89'",
+       "entra": {
+        "dorsal": 11,
+        "nombre": "DE ANDRADE FAVARO, JOAO VITOR"
+       },
+       "sale": {
+        "dorsal": 4,
+        "nombre": "EZIKE, JOHN OLUCHUKWU"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "29'",
+       "jugador": "TOURAY, SANKUNG",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "43'",
+       "jugador": "CHINABU, DENIS EMEKA",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "65'",
+       "jugador": "MELITON HERNANDEZ, ISMAEL",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "90'+2",
+       "jugador": "HISADO MORGADO, JULIAN",
+       "tipo": "amarilla"
+      }
+     ]
+    }
+   ],
+   "estadio": "CAMPO FEDERATIVO DE SAN ROQUE",
+   "ciudad": "Badajoz"
+  },
+  {
+   "jornada": 5,
+   "fecha": "2026-10-18",
+   "hora": "18:00",
+   "local": "C.D. BADAJOZ B",
+   "visitante": "C.F. SAN JORGE A",
+   "arbitros": [
+    {
+     "rol": "Árbitro",
+     "nombre": "MORENO CANALES, ROBERTO"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "PULIDO REY, SILVIA"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "SALGADO HOLGADO, JAVIER"
+    }
+   ],
+   "goles": [
+    {
+     "minuto": "32'",
+     "jugador": "CARDENAS TITOS, ADRIÁN FELIPE",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "45'+2",
+     "jugador": "GASPERINI, GUSTAVO FRANCISCO",
+     "tipo": "gol"
+    }
+   ],
+   "equipos": [
+    {
+     "nombre": "C.D. BADAJOZ B",
+     "titulares": [
+      {
+       "dorsal": 13,
+       "nombre": "MORALES ROLDÁN, IVAN"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "FEIJOO MAGNO, ANER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "ROCO BERMEJO, JAIME"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "CARDENAS TITOS, ADRIÁN FELIPE"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "GASPERINI, GUSTAVO FRANCISCO"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "GALAPERO BERMEJO, MARTIN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "MUGA UTRERO, FRANCISCO"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "RAMOS SANTOS, RUBEN"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "CALLES DIAZ, DAVID"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "GONZALEZ CALVO, JUAN JOSE"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 1,
+       "nombre": "TORRES CORTES, MIGUEL ANGEL"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "SANCHEZ USURELU, DAVID"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "OCAÑA FALERO, JAVIER"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "DELGADO GONZALEZ, CARLOS"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "CORONA SHTURMAN, ILAN"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "RUBIO SOTO, RUBEN"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "TAMUDO SILVA, RAUL"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "LOZANO GARCIA, IKER"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Campo",
+       "nombre": "RIVAS NANITA, ADRIAN"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "MEDINA RIOS, NICOLAS ESTEBAN"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "NUÑEZ GARCIA, RICARDO"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "65'",
+       "entra": {
+        "dorsal": 19,
+        "nombre": "TAMUDO SILVA, RAUL"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "MUGA UTRERO, FRANCISCO"
+       }
+      },
+      {
+       "minuto": "65'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "RUBIO SOTO, RUBEN"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+       }
+      },
+      {
+       "minuto": "74'",
+       "entra": {
+        "dorsal": 20,
+        "nombre": "LOZANO GARCIA, IKER"
+       },
+       "sale": {
+        "dorsal": 11,
+        "nombre": "GONZALEZ CALVO, JUAN JOSE"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "71'",
+       "jugador": "GONZALEZ CALVO, JUAN JOSE",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "79'",
+       "jugador": "GASPERINI, GUSTAVO FRANCISCO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "86'",
+       "jugador": "CARDENAS TITOS, ADRIÁN FELIPE",
+       "tipo": "amarilla"
+      }
+     ]
+    },
+    {
+     "nombre": "C.F. SAN JORGE A",
+     "titulares": [
+      {
+       "dorsal": 2,
+       "nombre": "BORREGO LLERA, SEBASTIAN"
+      },
+      {
+       "dorsal": 1,
+       "nombre": "CARRETAS RASTROLLO, ALVARO"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "CORDERO PIRIZ, ANTONIO JOSE"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "HASSANA MOHAMED, SALAH"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "BASAGO MORATO, JOSE MARIA"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "SANTOS GARCIA, ALEJANDRO"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "GALLARDO DAVILA, ALBERTO"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "PEREZ SANTOS, ROBERTO"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "PERERA ROSADO, ISMAEL"
+      },
+      {
+       "dorsal": 21,
+       "nombre": "GONZALEZ NUÑEZ, ALEJANDRO"
+      },
+      {
+       "dorsal": 22,
+       "nombre": "SILVA LOPEZ, MANUEL"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 4,
+       "nombre": "RAGEL ROMERO, ALEJANDRO"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "RODRIGUEZ SANCHEZ, ESTEBAN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "VALERIO RIVERO, MIGUEL ANGEL"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "SANCHEZ PACHECO, JORGE"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "GONZALEZ SILVA, JORGE"
+      },
+      {
+       "dorsal": 23,
+       "nombre": "CORDON RODRIGUEZ, CARLOS"
+      },
+      {
+       "dorsal": 25,
+       "nombre": "SANTOS VIDIGAL, JAVIER"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "SILVA GÓMEZ, JAVIER"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "CUELLAR BRAVO, CESAR MANUEL"
+      },
+      {
+       "cargo": "ENCARGADO DE MATERIAL",
+       "nombre": "MORALES CASADO, JUAN JOSE"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 5,
+        "nombre": "RODRIGUEZ SANCHEZ, ESTEBAN"
+       },
+       "sale": {
+        "dorsal": 17,
+        "nombre": "PEREZ SANTOS, ROBERTO"
+       }
+      },
+      {
+       "minuto": "60'",
+       "entra": {
+        "dorsal": 7,
+        "nombre": "VALERIO RIVERO, MIGUEL ANGEL"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "HASSANA MOHAMED, SALAH"
+       }
+      },
+      {
+       "minuto": "60'",
+       "entra": {
+        "dorsal": 8,
+        "nombre": "SANCHEZ PACHECO, JORGE"
+       },
+       "sale": {
+        "dorsal": 16,
+        "nombre": "GALLARDO DAVILA, ALBERTO"
+       }
+      },
+      {
+       "minuto": "67'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "GONZALEZ SILVA, JORGE"
+       },
+       "sale": {
+        "dorsal": 22,
+        "nombre": "SILVA LOPEZ, MANUEL"
+       }
+      },
+      {
+       "minuto": "78'",
+       "entra": {
+        "dorsal": 23,
+        "nombre": "CORDON RODRIGUEZ, CARLOS"
+       },
+       "sale": {
+        "dorsal": 2,
+        "nombre": "BORREGO LLERA, SEBASTIAN"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "36'",
+       "jugador": "CUELLAR BRAVO, CESAR MANUEL",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "62'",
+       "jugador": "VALERIO RIVERO, MIGUEL ANGEL",
+       "tipo": "amarilla"
+      }
+     ]
+    }
+   ],
+   "estadio": "CAMPO \"A\" EUSEBIO BEJARANO VILARO",
+   "ciudad": "Badajoz"
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-10-25",
+   "hora": "17:00",
+   "local": "RACING C.P. VALVERDEÑO A",
+   "visitante": "C.D. BADAJOZ B",
+   "arbitros": [
+    {
+     "rol": "Árbitro",
+     "nombre": "BLANCO REJANO, FLOR"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "PACHON DE LA HOZ, VANESA"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "CORREA LOPEZ, HUGO"
+    }
+   ],
+   "goles": [
+    {
+     "minuto": "37'",
+     "jugador": "ROJA JIMENO, RUBEN ALBERTO",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "54'",
+     "jugador": "GONZALEZ CALVO, JUAN JOSE",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "73'",
+     "jugador": "JORGE ORTIZ, JUAN MIGUEL",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "87'",
+     "jugador": "GARCIA MEJIAS, RAFAEL",
+     "tipo": "gol"
+    }
+   ],
+   "equipos": [
+    {
+     "nombre": "RACING C.P. VALVERDEÑO A",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "BARRENA GUERRERO, ASIER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "VILLAFAINA BUENO, MARCOS A"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "RODRIGUEZ VENEGAS, JONATAN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "BOTELLO CORBACHO, JOSE MANUEL"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "JORGE ORTIZ, JUAN MIGUEL"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "SILVA REYES, JOAQUIN"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "ROMERO LOPEZ, ALEJANDRO"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "BANNOU CHAMS EDDINE, AHMED"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "SANCHEZ DELICADO, ANTONIO"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "ROJA JIMENO, RUBEN ALBERTO"
+      },
+      {
+       "dorsal": 21,
+       "nombre": "MOTA PACHECO, JUAN CARLOS"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 5,
+       "nombre": "AMPONSAH, ISAAC"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "DOMINGUEZ GONZALEZ, JUAN MANUEL"
+      },
+      {
+       "dorsal": 13,
+       "nombre": "CORREA LUNAR, ALFONSO"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "DIAZ CORCHUELO, HUGO"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "LOPEZ CUELLAR, ISRAEL"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "GONZALEZ OLIVENZA, CRISTIAN"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "CASTRO ACEVEDO, ANTONIO"
+      },
+      {
+       "dorsal": 22,
+       "nombre": "PERERA SANCHEZ, ROBERTO"
+      },
+      {
+       "dorsal": 30,
+       "nombre": "TAMUDO MACHO, CARLOS"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Campo",
+       "nombre": "MORENO RABEL, PEDRO MANUEL"
+      },
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "MORENO RABEL, PEDRO MANUEL"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "BRAVO GONZALEZ, AITOR"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "ANTUNEZ CHACON, JAVIER"
+      },
+      {
+       "cargo": "PREPARADOR FISICO",
+       "nombre": "OLIVERA ORTIZ, CARLOS"
+      },
+      {
+       "cargo": "ENTRENADOR PORTEROS",
+       "nombre": "DA SILVA RICARDO LOPES, BRUNO JOSE"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "30'",
+       "entra": {
+        "dorsal": 16,
+        "nombre": "LOPEZ CUELLAR, ISRAEL"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "BOTELLO CORBACHO, JOSE MANUEL"
+       }
+      },
+      {
+       "minuto": "57'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "GONZALEZ OLIVENZA, CRISTIAN"
+       },
+       "sale": {
+        "dorsal": 3,
+        "nombre": "VILLAFAINA BUENO, MARCOS A"
+       }
+      },
+      {
+       "minuto": "62'",
+       "entra": {
+        "dorsal": 5,
+        "nombre": "AMPONSAH, ISAAC"
+       },
+       "sale": {
+        "dorsal": 21,
+        "nombre": "MOTA PACHECO, JUAN CARLOS"
+       }
+      },
+      {
+       "minuto": "67'",
+       "entra": {
+        "dorsal": 30,
+        "nombre": "TAMUDO MACHO, CARLOS"
+       },
+       "sale": {
+        "dorsal": 15,
+        "nombre": "BANNOU CHAMS EDDINE, AHMED"
+       }
+      },
+      {
+       "minuto": "77'",
+       "entra": {
+        "dorsal": 14,
+        "nombre": "DIAZ CORCHUELO, HUGO"
+       },
+       "sale": {
+        "dorsal": 11,
+        "nombre": "ROMERO LOPEZ, ALEJANDRO"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "18'",
+       "jugador": "SILVA REYES, JOAQUIN",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "67'",
+       "jugador": "ROJA JIMENO, RUBEN ALBERTO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "75'",
+       "jugador": "SILVA REYES, JOAQUIN",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "80'",
+       "jugador": "PERERA SANCHEZ, ROBERTO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "87'",
+       "jugador": "DIAZ CORCHUELO, HUGO",
+       "tipo": "amarilla"
+      }
+     ]
+    },
+    {
+     "nombre": "C.D. BADAJOZ B",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "TORRES CORTES, MIGUEL ANGEL"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "FEIJOO MAGNO, ANER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "ROCO BERMEJO, JAIME"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "CARDENAS TITOS, ADRIÁN FELIPE"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "DELGADO GONZALEZ, CARLOS"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "GALAPERO BERMEJO, MARTIN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "TAMUDO SILVA, RAUL"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "GARCIA MEJIAS, RAFAEL"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "CALLES DIAZ, DAVID"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "GONZALEZ CALVO, JUAN JOSE"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 25,
+       "nombre": "MORALES ROLDÁN, IVAN"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "SANCHEZ USURELU, DAVID"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "OCAÑA FALERO, JAVIER"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "MAIA DA CUNHA, CARLOS MATHEUS"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "CORONA SHTURMAN, ILAN"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "CORVO MORENO, ANTONIO"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "MUGA UTRERO, FRANCISCO"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "SABALA DE LOS SANTOS, LUIS ALBERTO"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "RIVAS NANITA, ADRIAN"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "MEDINA RIOS, NICOLAS ESTEBAN"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "NUÑEZ GARCIA, RICARDO"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 19,
+        "nombre": "MUGA UTRERO, FRANCISCO"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+       }
+      },
+      {
+       "minuto": "58'",
+       "entra": {
+        "dorsal": 15,
+        "nombre": "MAIA DA CUNHA, CARLOS MATHEUS"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "TAMUDO SILVA, RAUL"
+       }
+      },
+      {
+       "minuto": "58'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "CORVO MORENO, ANTONIO"
+       },
+       "sale": {
+        "dorsal": 5,
+        "nombre": "DELGADO GONZALEZ, CARLOS"
+       }
+      },
+      {
+       "minuto": "67'",
+       "entra": {
+        "dorsal": 17,
+        "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+       },
+       "sale": {
+        "dorsal": 11,
+        "nombre": "GONZALEZ CALVO, JUAN JOSE"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "15'",
+       "jugador": "ANTUNEZ MADRIGAL, FRANCISCO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "49'",
+       "jugador": "GARCIA MEJIAS, RAFAEL",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "52'",
+       "jugador": "TORRES CORTES, MIGUEL ANGEL",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "68'",
+       "jugador": "CARDENAS TITOS, ADRIÁN FELIPE",
+       "tipo": "amarilla"
+      }
+     ]
+    }
+   ],
+   "estadio": "MUNICIPAL DE VALVERDE DE LEGANES SAN ROQUE",
+   "ciudad": "Valverde De Leganés"
+  },
+  {
+   "jornada": 7,
+   "fecha": "2026-11-08",
+   "hora": "16:00",
+   "local": "C.D. BADAJOZ B",
+   "visitante": "TRUJILLANOS CLUB DE FUTBOL",
+   "arbitros": [
+    {
+     "rol": "Árbitro",
+     "nombre": "LOPEZ OSORIO, CAMILO"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "CORREA LOPEZ, HUGO"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "ASENSIO VALLINA, RAUL"
+    }
+   ],
+   "goles": [
+    {
+     "minuto": "4'",
+     "jugador": "MUGA UTRERO, FRANCISCO",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "46'",
+     "jugador": "RAMOS SANTOS, RUBEN",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "55'",
+     "jugador": "MAIA DA CUNHA, CARLOS MATHEUS",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "77'",
+     "jugador": "CUELLAR GONZALEZ, AITOR",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "86'",
+     "jugador": "MAIA DA CUNHA, CARLOS MATHEUS",
+     "tipo": "gol"
+    }
+   ],
+   "equipos": [
+    {
+     "nombre": "C.D. BADAJOZ B",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "TORRES CORTES, MIGUEL ANGEL"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "FEIJOO MAGNO, ANER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "ROCO BERMEJO, JAIME"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "DELGADO GONZALEZ, CARLOS"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "GASPERINI, GUSTAVO FRANCISCO"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "GALAPERO BERMEJO, MARTIN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "TAMUDO SILVA, RAUL"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "OLLERO GÓMEZ, PABLO"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "MUGA UTRERO, FRANCISCO"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "RAMOS SANTOS, RUBEN"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "GONZALEZ CALVO, JUAN JOSE"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 13,
+       "nombre": "MORALES ROLDÁN, IVAN"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "SANCHEZ USURELU, DAVID"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "OCAÑA FALERO, JAVIER"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "CARDENAS TITOS, ADRIÁN FELIPE"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "CALLES DIAZ, DAVID"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "MAIA DA CUNHA, CARLOS MATHEUS"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "CORONA SHTURMAN, ILAN"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Campo",
+       "nombre": "RIVAS NANITA, ROBERTO"
+      },
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "RIVAS NANITA, ADRIAN"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "MEDINA RIOS, NICOLAS ESTEBAN"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "NUÑEZ GARCIA, RICARDO"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "31'",
+       "entra": {
+        "dorsal": 19,
+        "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+       },
+       "sale": {
+        "dorsal": 8,
+        "nombre": "OLLERO GÓMEZ, PABLO"
+       }
+      },
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 17,
+        "nombre": "MAIA DA CUNHA, CARLOS MATHEUS"
+       },
+       "sale": {
+        "dorsal": 11,
+        "nombre": "GONZALEZ CALVO, JUAN JOSE"
+       }
+      },
+      {
+       "minuto": "69'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "RODRÍGUEZ VAQUERA, ANGEL"
+       },
+       "sale": {
+        "dorsal": 9,
+        "nombre": "MUGA UTRERO, FRANCISCO"
+       }
+      },
+      {
+       "minuto": "81'",
+       "entra": {
+        "dorsal": 16,
+        "nombre": "CALLES DIAZ, DAVID"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "TAMUDO SILVA, RAUL"
+       }
+      },
+      {
+       "minuto": "86'",
+       "entra": {
+        "dorsal": 20,
+        "nombre": "CORONA SHTURMAN, ILAN"
+       },
+       "sale": {
+        "dorsal": 4,
+        "nombre": "DELGADO GONZALEZ, CARLOS"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "56'",
+       "jugador": "DELGADO GONZALEZ, CARLOS",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "84'",
+       "jugador": "ANTUNEZ MADRIGAL, FRANCISCO",
+       "tipo": "amarilla"
+      }
+     ]
+    },
+    {
+     "nombre": "TRUJILLANOS CLUB DE FUTBOL",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "VARGAS ORDOÑEZ, ALEJANDRO"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "RODRIGUEZ VEGA, DAVID"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "MARTIN GARCIA, LUIS"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "SAEZ JIMENEZ, CARLOS"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "LOPEZ CANO, DANIEL"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "GIL RAMIREZ, VICTOR"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "CUELLAR GONZALEZ, AITOR"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "PEÑATO SAUCEDA, PABLO"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "CARMONA SORIANO, SAMUEL"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "RADAH, MOHAMMAD EDRIS"
+      },
+      {
+       "dorsal": 21,
+       "nombre": "KONATE KONATE, VAKABA"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 13,
+       "nombre": "LÓPEZ MORALES, JUAN"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "PEREZ MEJIAS, BRANDON"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "BARRAGAN MONTERO, IVAN"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "ROMERO GAMINO, JULIAN"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "MARTINEZ SMITH, EYKEL EDUARDO"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "CASQUERO CARMONA, JAVIER"
+      },
+      {
+       "dorsal": 28,
+       "nombre": "ROMERO ALVAREZ, AITOR"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "Entrenador",
+       "nombre": "MIRANDA GARCIA, RAUL"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "TABERO DIAZ, JUAN"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "67'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "CASQUERO CARMONA, JAVIER"
+       },
+       "sale": {
+        "dorsal": 2,
+        "nombre": "RODRIGUEZ VEGA, DAVID"
+       }
+      },
+      {
+       "minuto": "67'",
+       "entra": {
+        "dorsal": 14,
+        "nombre": "ROMERO GAMINO, JULIAN"
+       },
+       "sale": {
+        "dorsal": 17,
+        "nombre": "CARMONA SORIANO, SAMUEL"
+       }
+      },
+      {
+       "minuto": "76'",
+       "entra": {
+        "dorsal": 28,
+        "nombre": "ROMERO ALVAREZ, AITOR"
+       },
+       "sale": {
+        "dorsal": 6,
+        "nombre": "LOPEZ CANO, DANIEL"
+       }
+      },
+      {
+       "minuto": "84'",
+       "entra": {
+        "dorsal": 9,
+        "nombre": "BARRAGAN MONTERO, IVAN"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "CUELLAR GONZALEZ, AITOR"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "48'",
+       "jugador": "RODRIGUEZ VEGA, DAVID",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "52'",
+       "jugador": "GIL RAMIREZ, VICTOR",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "78'",
+       "jugador": "LOPEZ CANO, DANIEL",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "83'",
+       "jugador": "MARTIN GARCIA, LUIS",
+       "tipo": "amarilla"
+      }
+     ]
+    }
+   ],
+   "estadio": "CAMPO \"A\" EUSEBIO BEJARANO VILARO",
+   "ciudad": "Badajoz"
+  },
+  {
+   "jornada": 8,
+   "fecha": "2026-11-15",
+   "hora": "12:30",
+   "local": "C.D. VALDELACALZADA A",
+   "visitante": "C.D. BADAJOZ B",
+   "arbitros": [
+    {
+     "rol": "Árbitro",
+     "nombre": "GONZALEZ GRANADO, ALVARO"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "VAZQUEZ GOMEZ, CARLOS"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "RIVERO DIAZ, MATEO"
+    }
+   ],
+   "goles": [
+    {
+     "minuto": "68'",
+     "jugador": "GONZALEZ CALVO, JUAN JOSE",
+     "tipo": "penalti"
+    },
+    {
+     "minuto": "83'",
+     "jugador": "GODOY DIAZ, ANTONIO MARIA",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "90'+4",
+     "jugador": "GODOY DIAZ, ANTONIO MARIA",
+     "tipo": "gol"
+    }
+   ],
+   "equipos": [
+    {
+     "nombre": "C.D. VALDELACALZADA A",
+     "titulares": [
+      {
+       "dorsal": 13,
+       "nombre": "ARISTIZABAL GIL, GUILLERMO"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "REDONDO GARCIA, JOSE ANGEL"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "CIDONCHA LECHON, IKER"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "NORIEGA RAMIREZ, JAVIER"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "SANTIAGO BENITEZ, JAIME"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "SECO NORIEGA, JUAN CARLOS"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "AUNION CAYETANO, ASIER"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "MARTIN PEREZ, MARCOS"
+      },
+      {
+       "dorsal": 22,
+       "nombre": "AMO MENDEZ, LUCAS"
+      },
+      {
+       "dorsal": 23,
+       "nombre": "GIRALDO SANCHEZ, DANIEL"
+      },
+      {
+       "dorsal": 24,
+       "nombre": "GODOY DIAZ, ANTONIO MARIA"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 1,
+       "nombre": "IGLESIAS ALVAREZ, ANTONIO"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "NIETO FRANCO, IGNACIO"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "LOZANO CASTUERA, JOSE MARIA"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "GOMEZ EXPOSITO, JOSE ANTONIO"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "GRANADO DIAZ, ANTONIO"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "MEDINA PAJUELO, CRISTOFER"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "JABATO CERON, JESUS"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "PILO TIENZA, JOSE DAVID"
+      },
+      {
+       "dorsal": 26,
+       "nombre": "MACIAS NAVARRO, ENRIQUE MANUEL"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Campo",
+       "nombre": "ACEDO GARCIA, RAUL"
+      },
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "HIDALGO GARCIA, RAUL"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "DURÁN PIÑERO, ALEJANDRO JOSÉ"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "OTERO CALDERON, EDUARDO"
+      },
+      {
+       "cargo": "PREPARADOR FISICO",
+       "nombre": "MANSILLA GONZÁLEZ, SAÚL"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "53'",
+       "entra": {
+        "dorsal": 17,
+        "nombre": "PILO TIENZA, JOSE DAVID"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "NORIEGA RAMIREZ, JAVIER"
+       }
+      },
+      {
+       "minuto": "74'",
+       "entra": {
+        "dorsal": 9,
+        "nombre": "GRANADO DIAZ, ANTONIO"
+       },
+       "sale": {
+        "dorsal": 6,
+        "nombre": "CIDONCHA LECHON, IKER"
+       }
+      },
+      {
+       "minuto": "77'",
+       "entra": {
+        "dorsal": 14,
+        "nombre": "JABATO CERON, JESUS"
+       },
+       "sale": {
+        "dorsal": 16,
+        "nombre": "SECO NORIEGA, JUAN CARLOS"
+       }
+      },
+      {
+       "minuto": "85'",
+       "entra": {
+        "dorsal": 8,
+        "nombre": "GOMEZ EXPOSITO, JOSE ANTONIO"
+       },
+       "sale": {
+        "dorsal": 18,
+        "nombre": "AUNION CAYETANO, ASIER"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "33'",
+       "jugador": "SECO NORIEGA, JUAN CARLOS",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "55'",
+       "jugador": "GIRALDO SANCHEZ, DANIEL",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "75'",
+       "jugador": "AUNION CAYETANO, ASIER",
+       "tipo": "amarilla"
+      }
+     ]
+    },
+    {
+     "nombre": "C.D. BADAJOZ B",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "MORALES ROLDÁN, IVAN"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "FEIJOO MAGNO, ANER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "ROCO BERMEJO, JAIME"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "CORVO MORENO, ANTONIO"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "GARCIA MEJIAS, RAFAEL"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "GALAPERO BERMEJO, MARTIN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "MAIA DA CUNHA, CARLOS MATHEUS"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "RAMOS SANTOS, RUBEN"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "CALLES DIAZ, DAVID"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "MUGA UTRERO, FRANCISCO"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 25,
+       "nombre": "TORRES CORTES, MIGUEL ANGEL"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "SANCHEZ USURELU, DAVID"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "OCAÑA FALERO, JAVIER"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "DELGADO GONZALEZ, CARLOS"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "TAMUDO SILVA, RAUL"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "GONZALEZ CALVO, JUAN JOSE"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "SUAREZ GARCIA, JAVIER"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "CORONA SHTURMAN, ILAN"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "RIVAS NANITA, ADRIAN"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "MEDINA RIOS, NICOLAS ESTEBAN"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "NUÑEZ GARCIA, RICARDO"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 17,
+        "nombre": "GONZALEZ CALVO, JUAN JOSE"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "MAIA DA CUNHA, CARLOS MATHEUS"
+       }
+      },
+      {
+       "minuto": "71'",
+       "entra": {
+        "dorsal": 16,
+        "nombre": "TAMUDO SILVA, RAUL"
+       },
+       "sale": {
+        "dorsal": 11,
+        "nombre": "MUGA UTRERO, FRANCISCO"
+       }
+      },
+      {
+       "minuto": "76'",
+       "entra": {
+        "dorsal": 20,
+        "nombre": "CORONA SHTURMAN, ILAN"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "33'",
+       "jugador": "MUGA UTRERO, FRANCISCO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "63'",
+       "jugador": "CORVO MORENO, ANTONIO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "75'",
+       "jugador": "DELGADO GONZALEZ, CARLOS",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "81'",
+       "jugador": "TAMUDO SILVA, RAUL",
+       "tipo": "amarilla"
+      }
+     ]
+    }
+   ],
+   "estadio": "MUNICIPAL DE VALDELACALZADA",
+   "ciudad": "Valdelacalzada"
+  },
+  {
+   "jornada": 9,
+   "fecha": "2026-11-22",
+   "hora": "16:00",
+   "local": "C.D. BADAJOZ B",
+   "visitante": "VALDEBOTOA C.F.",
+   "arbitros": [
+    {
+     "rol": "Árbitro",
+     "nombre": "ARROYO ROMAN, GABRIEL"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "DERECHO AREVALO, ALVARO"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "SIMON LAJAS, DANIEL"
+    }
+   ],
+   "goles": [
+    {
+     "minuto": "11'",
+     "jugador": "CALLES DIAZ, DAVID",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "42'",
+     "jugador": "ANTUNEZ MADRIGAL, FRANCISCO",
+     "tipo": "gol"
+    }
+   ],
+   "equipos": [
+    {
+     "nombre": "C.D. BADAJOZ B",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "TORRES CORTES, MIGUEL ANGEL"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "FEIJOO MAGNO, ANER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "ROCO BERMEJO, JAIME"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "DELGADO GONZALEZ, CARLOS"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "GASPERINI, GUSTAVO FRANCISCO"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "GALAPERO BERMEJO, MARTIN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "TAMUDO SILVA, RAUL"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "RAMOS SANTOS, RUBEN"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "CALLES DIAZ, DAVID"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "GONZALEZ CALVO, JUAN JOSE"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 13,
+       "nombre": "MORALES ROLDÁN, IVAN"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "SANCHEZ USURELU, DAVID"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "OCAÑA FALERO, JAVIER"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "EXPOSITO SANCHEZ, MIGUEL"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "MUGA UTRERO, FRANCISCO"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "MAIA DA CUNHA, CARLOS MATHEUS"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "CORONA SHTURMAN, ILAN"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Campo",
+       "nombre": "THOVAR DE LA CONCEPCIÓN, ALVARO"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "No presenta"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "58'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "MAIA DA CUNHA, CARLOS MATHEUS"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+       }
+      },
+      {
+       "minuto": "58'",
+       "entra": {
+        "dorsal": 20,
+        "nombre": "CORONA SHTURMAN, ILAN"
+       },
+       "sale": {
+        "dorsal": 18,
+        "nombre": "MAIA DA CUNHA, CARLOS MATHEUS"
+       }
+      },
+      {
+       "minuto": "62'",
+       "entra": {
+        "dorsal": 17,
+        "nombre": "MUGA UTRERO, FRANCISCO"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "TAMUDO SILVA, RAUL"
+       }
+      },
+      {
+       "minuto": "69'",
+       "entra": {
+        "dorsal": 14,
+        "nombre": "OCAÑA FALERO, JAVIER"
+       },
+       "sale": {
+        "dorsal": 6,
+        "nombre": "GALAPERO BERMEJO, MARTIN"
+       }
+      },
+      {
+       "minuto": "86'",
+       "entra": {
+        "dorsal": 16,
+        "nombre": "EXPOSITO SANCHEZ, MIGUEL"
+       },
+       "sale": {
+        "dorsal": 3,
+        "nombre": "ROCO BERMEJO, JAIME"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "52'",
+       "jugador": "GASPERINI, GUSTAVO FRANCISCO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "72'",
+       "jugador": "FEIJOO MAGNO, ANER",
+       "tipo": "amarilla"
+      }
+     ]
+    },
+    {
+     "nombre": "VALDEBOTOA C.F.",
+     "titulares": [
+      {
+       "dorsal": 25,
+       "nombre": "ARDILA PEREZ, JAIRO"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "TORRES MALDONADO, MIGUEL"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "GUTIERREZ LOPEZ, MARCO"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "ESCUDERO SORIANO, GONZALO"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "SANCHEZ ROMERO, JUAN MANUEL"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "CASADO MATEOS, MARIO"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "MUÑINO GALLEGO, ROBERTO"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "AVEIRO MORALES, MIGUEL"
+      },
+      {
+       "dorsal": 21,
+       "nombre": "SANCHEZ FERNANDEZ, ARIEL"
+      },
+      {
+       "dorsal": 23,
+       "nombre": "PALACIO ALCOLEA, LUIS"
+      },
+      {
+       "dorsal": 27,
+       "nombre": "MUÑOZ SAYAGO, JAVIER"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 1,
+       "nombre": "AGUDO DOMINGUEZ, JOSE CARLOS"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "BLANCO DURAN, ALEJANDRO"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "FERNÁNDEZ CORTÉS, CESAR AMADOR"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "PERERA FLORES, AITOR"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "SANTOS DIAZ, ISAAC"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "BAEZ MARTIN, IKER"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "FONSECA AREVALO, DAVID"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "LEBRATO AREVALO, DANIEL"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "ESCRIBANO GARCIA, JOEL"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "SANCHEZ MARTIN, ABRAHAM"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "LOPEZ DE LA CONCEPCION, JOSE MARIA"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "LÓPEZ RODRIGUEZ, IVAN"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "30'",
+       "entra": {
+        "dorsal": 20,
+        "nombre": "ESCRIBANO GARCIA, JOEL"
+       },
+       "sale": {
+        "dorsal": 27,
+        "nombre": "MUÑOZ SAYAGO, JAVIER"
+       }
+      },
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 14,
+        "nombre": "BAEZ MARTIN, IKER"
+       },
+       "sale": {
+        "dorsal": 21,
+        "nombre": "SANCHEZ FERNANDEZ, ARIEL"
+       }
+      },
+      {
+       "minuto": "63'",
+       "entra": {
+        "dorsal": 16,
+        "nombre": "FONSECA AREVALO, DAVID"
+       },
+       "sale": {
+        "dorsal": 23,
+        "nombre": "PALACIO ALCOLEA, LUIS"
+       }
+      },
+      {
+       "minuto": "63'",
+       "entra": {
+        "dorsal": 11,
+        "nombre": "SANTOS DIAZ, ISAAC"
+       },
+       "sale": {
+        "dorsal": 18,
+        "nombre": "AVEIRO MORALES, MIGUEL"
+       }
+      },
+      {
+       "minuto": "72'",
+       "entra": {
+        "dorsal": 3,
+        "nombre": "FERNÁNDEZ CORTÉS, CESAR AMADOR"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "GUTIERREZ LOPEZ, MARCO"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "25'",
+       "jugador": "GUTIERREZ LOPEZ, MARCO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "58'",
+       "jugador": "MUÑINO GALLEGO, ROBERTO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "68'",
+       "jugador": "LÓPEZ RODRIGUEZ, IVAN",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "75'",
+       "jugador": "SANCHEZ ROMERO, JUAN MANUEL",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "77'",
+       "jugador": "FONSECA AREVALO, DAVID",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "82'",
+       "jugador": "SANTOS DIAZ, ISAAC",
+       "tipo": "amarilla"
+      }
+     ]
+    }
+   ],
+   "estadio": "CAMPO \"A\" EUSEBIO BEJARANO VILARO",
+   "ciudad": "Badajoz"
+  },
+  {
+   "jornada": 10,
+   "fecha": "2026-11-29",
+   "hora": "12:30",
+   "local": "A.F. HERNANDO DE SOTO A",
+   "visitante": "C.D. BADAJOZ B",
+   "arbitros": [
+    {
+     "rol": "Árbitro",
+     "nombre": "LOPEZ OSORIO, CAMILO"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "CORREA LOPEZ, HUGO"
+    },
+    {
+     "rol": "Asistente",
+     "nombre": "GONZALEZ SANCHEZ, ADRIAN"
+    }
+   ],
+   "goles": [
+    {
+     "minuto": "71'",
+     "jugador": "MANSILLA, AQUILES VALENTIN",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "84'",
+     "jugador": "TAMUDO SILVA, RAUL",
+     "tipo": "gol"
+    },
+    {
+     "minuto": "90'+3",
+     "jugador": "CALLES DIAZ, DAVID",
+     "tipo": "gol"
+    }
+   ],
+   "equipos": [
+    {
+     "nombre": "A.F. HERNANDO DE SOTO A",
+     "titulares": [
+      {
+       "dorsal": 1,
+       "nombre": "SANCHEZ BERNAL, ALBERTO"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "LARIOS GONZALEZ, JAVIER"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "BALLESTEROS LOPEZ, PABLO"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "CUNHA OLIVEIRA, TELMO ALEXANDRE"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "DELGADO SOLIS, RAUL"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "ROSA AGHO, JOSEPH"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "GORDILLO CHINARRO, JORGE"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "DE LA PARRA PINILLA, DAVID"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "BENEGAS ROMERO, SERGIO"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "SERRANO RODRIGUEZ, JOSE MARIA"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "BALSERA DIAZ, ALEJANDRO"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 13,
+       "nombre": "ALVEZ MARTINEZ, JESUS RAMON"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "GONZALEZ GARCIA, FRANCISCO JAVIER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "JARAMAGO ADAME, MARCELINO"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "BALLESTEROS LOPEZ, JOSE CARLOS"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "HERNANDEZ DURAN, JESUS"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "BARAHONA CORDERO, HUGO"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "MELENDEZ RUBIO, JAVIER"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "FERNANDEZ GONZALEZ, ISMAEL"
+      },
+      {
+       "dorsal": 21,
+       "nombre": "HAUT FLORES, GERARDO"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "DEL. Campo",
+       "nombre": "Gonzalez Rodriguez, Francisco Tomás"
+      },
+      {
+       "cargo": "DEL. Equipo",
+       "nombre": "FLORES MARTIN, PABLO"
+      },
+      {
+       "cargo": "Entrenador",
+       "nombre": "HERRERA VIERA, MANUEL FERNANDO"
+      },
+      {
+       "cargo": "AYUDANTE SANITARIO",
+       "nombre": "SAYAGO LOPEZ, JESUS"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 20,
+        "nombre": "FERNANDEZ GONZALEZ, ISMAEL"
+       },
+       "sale": {
+        "dorsal": 6,
+        "nombre": "BALLESTEROS LOPEZ, PABLO"
+       }
+      },
+      {
+       "minuto": "57'",
+       "entra": {
+        "dorsal": 21,
+        "nombre": "HAUT FLORES, GERARDO"
+       },
+       "sale": {
+        "dorsal": 17,
+        "nombre": "BENEGAS ROMERO, SERGIO"
+       }
+      },
+      {
+       "minuto": "57'",
+       "entra": {
+        "dorsal": 12,
+        "nombre": "MELENDEZ RUBIO, JAVIER"
+       },
+       "sale": {
+        "dorsal": 11,
+        "nombre": "ROSA AGHO, JOSEPH"
+       }
+      },
+      {
+       "minuto": "65'",
+       "entra": {
+        "dorsal": 4,
+        "nombre": "BALLESTEROS LOPEZ, JOSE CARLOS"
+       },
+       "sale": {
+        "dorsal": 14,
+        "nombre": "GORDILLO CHINARRO, JORGE"
+       }
+      },
+      {
+       "minuto": "69'",
+       "entra": {
+        "dorsal": 9,
+        "nombre": "BARAHONA CORDERO, HUGO"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "DELGADO SOLIS, RAUL"
+       }
+      }
+     ],
+     "tarjetas": []
+    },
+    {
+     "nombre": "C.D. BADAJOZ B",
+     "titulares": [
+      {
+       "dorsal": 13,
+       "nombre": "MORALES ROLDÁN, IVAN"
+      },
+      {
+       "dorsal": 2,
+       "nombre": "FEIJOO MAGNO, ANER"
+      },
+      {
+       "dorsal": 3,
+       "nombre": "ROCO BERMEJO, JAIME"
+      },
+      {
+       "dorsal": 4,
+       "nombre": "DELGADO GONZALEZ, CARLOS"
+      },
+      {
+       "dorsal": 5,
+       "nombre": "GASPERINI, GUSTAVO FRANCISCO"
+      },
+      {
+       "dorsal": 6,
+       "nombre": "GALAPERO BERMEJO, MARTIN"
+      },
+      {
+       "dorsal": 7,
+       "nombre": "TAMUDO SILVA, RAUL"
+      },
+      {
+       "dorsal": 8,
+       "nombre": "RAMOS SANTOS, RUBEN"
+      },
+      {
+       "dorsal": 9,
+       "nombre": "CALLES DIAZ, DAVID"
+      },
+      {
+       "dorsal": 10,
+       "nombre": "MAIA DA CUNHA, CARLOS MATHEUS"
+      },
+      {
+       "dorsal": 11,
+       "nombre": "MUGA UTRERO, FRANCISCO"
+      }
+     ],
+     "suplentes": [
+      {
+       "dorsal": 1,
+       "nombre": "TORRES CORTES, MIGUEL ANGEL"
+      },
+      {
+       "dorsal": 12,
+       "nombre": "SANCHEZ USURELU, DAVID"
+      },
+      {
+       "dorsal": 14,
+       "nombre": "OCAÑA FALERO, JAVIER"
+      },
+      {
+       "dorsal": 15,
+       "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+      },
+      {
+       "dorsal": 16,
+       "nombre": "EXPOSITO SANCHEZ, MIGUEL"
+      },
+      {
+       "dorsal": 17,
+       "nombre": "GONZALEZ CALVO, JUAN JOSE"
+      },
+      {
+       "dorsal": 18,
+       "nombre": "OLLERO GÓMEZ, PABLO"
+      },
+      {
+       "dorsal": 19,
+       "nombre": "MANSILLA, AQUILES VALENTIN"
+      },
+      {
+       "dorsal": 20,
+       "nombre": "CORONA SHTURMAN, ILAN"
+      }
+     ],
+     "staff": [
+      {
+       "cargo": "Entrenador",
+       "nombre": "CHANGO LAGUA, CESAR ORLANDO"
+      },
+      {
+       "cargo": "2ºEntrenador",
+       "nombre": "THOVAR DE LA CONCEPCION, ALVARO"
+      }
+     ],
+     "sustituciones": [
+      {
+       "minuto": "43'",
+       "entra": {
+        "dorsal": 18,
+        "nombre": "OLLERO GÓMEZ, PABLO"
+       },
+       "sale": {
+        "dorsal": 5,
+        "nombre": "GASPERINI, GUSTAVO FRANCISCO"
+       }
+      },
+      {
+       "minuto": "46'",
+       "entra": {
+        "dorsal": 17,
+        "nombre": "GONZALEZ CALVO, JUAN JOSE"
+       },
+       "sale": {
+        "dorsal": 11,
+        "nombre": "MUGA UTRERO, FRANCISCO"
+       }
+      },
+      {
+       "minuto": "53'",
+       "entra": {
+        "dorsal": 15,
+        "nombre": "ANTUNEZ MADRIGAL, FRANCISCO"
+       },
+       "sale": {
+        "dorsal": 10,
+        "nombre": "MAIA DA CUNHA, CARLOS MATHEUS"
+       }
+      },
+      {
+       "minuto": "57'",
+       "entra": {
+        "dorsal": 19,
+        "nombre": "MANSILLA, AQUILES VALENTIN"
+       },
+       "sale": {
+        "dorsal": 3,
+        "nombre": "ROCO BERMEJO, JAIME"
+       }
+      },
+      {
+       "minuto": "89'",
+       "entra": {
+        "dorsal": 16,
+        "nombre": "EXPOSITO SANCHEZ, MIGUEL"
+       },
+       "sale": {
+        "dorsal": 7,
+        "nombre": "TAMUDO SILVA, RAUL"
+       }
+      }
+     ],
+     "tarjetas": [
+      {
+       "minuto": "40'",
+       "jugador": "GASPERINI, GUSTAVO FRANCISCO",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "65'",
+       "jugador": "TORRES CORTES, MIGUEL ANGEL",
+       "tipo": "amarilla"
+      },
+      {
+       "minuto": "80'",
+       "jugador": "TAMUDO SILVA, RAUL",
+       "tipo": "amarilla"
+      }
+     ]
+    }
+   ],
+   "estadio": "ESTADIO MUNICIPAL DE BARCARROTA ANTONIO CUERDA",
+   "ciudad": "Barcarrota"
+  }
+ ],
+ "resultados": [
+  {
+   "jornada": 1,
+   "fecha": "2026-09-13",
+   "local": "A.D. LOBON",
+   "visitante": "A.D. VILLAR DEL REY INDUSTRIAL A",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 1,
+   "fecha": "2026-09-13",
+   "local": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+   "visitante": "C.D. BADAJOZ B",
+   "goles_local": 2,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 1,
+   "fecha": "2026-09-13",
+   "local": "C.P. ALBURQUERQUE A",
+   "visitante": "C.F. SAN JORGE A",
+   "goles_local": 2,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 1,
+   "fecha": "2026-09-13",
+   "local": "C.P. SANVICENTEÑO A",
+   "visitante": "RACING C.P. VALVERDEÑO A",
+   "goles_local": 3,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 1,
+   "fecha": "2026-09-13",
+   "local": "U.D. TALAVERA A",
+   "visitante": "TRUJILLANOS CLUB DE FUTBOL",
+   "goles_local": 4,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 1,
+   "fecha": "2026-09-13",
+   "local": "A.F. HERNANDO DE SOTO A",
+   "visitante": "C.D. VALDELACALZADA A",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 1,
+   "fecha": "2026-09-13",
+   "local": "A.D. OBANDINA",
+   "visitante": "VALDEBOTOA C.F.",
+   "goles_local": 1,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 2,
+   "fecha": "2026-09-20",
+   "local": "A.D. VILLAR DEL REY INDUSTRIAL A",
+   "visitante": "A.D. OBANDINA",
+   "goles_local": 2,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 2,
+   "fecha": "2026-09-20",
+   "local": "C.D. BADAJOZ B",
+   "visitante": "A.D. LOBON",
+   "goles_local": 3,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 2,
+   "fecha": "2026-09-20",
+   "local": "C.F. SAN JORGE A",
+   "visitante": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+   "goles_local": 3,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 2,
+   "fecha": "2026-09-20",
+   "local": "RACING C.P. VALVERDEÑO A",
+   "visitante": "C.P. ALBURQUERQUE A",
+   "goles_local": 6,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 2,
+   "fecha": "2026-09-20",
+   "local": "TRUJILLANOS CLUB DE FUTBOL",
+   "visitante": "C.P. SANVICENTEÑO A",
+   "goles_local": 0,
+   "goles_visitante": 5
+  },
+  {
+   "jornada": 2,
+   "fecha": "2026-09-20",
+   "local": "C.D. VALDELACALZADA A",
+   "visitante": "U.D. TALAVERA A",
+   "goles_local": 0,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 2,
+   "fecha": "2026-09-20",
+   "local": "VALDEBOTOA C.F.",
+   "visitante": "A.F. HERNANDO DE SOTO A",
+   "goles_local": 2,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 3,
+   "fecha": "2026-09-27",
+   "local": "A.D. VILLAR DEL REY INDUSTRIAL A",
+   "visitante": "C.D. BADAJOZ B",
+   "goles_local": 2,
+   "goles_visitante": 3
+  },
+  {
+   "jornada": 3,
+   "fecha": "2026-09-27",
+   "local": "A.D. LOBON",
+   "visitante": "C.F. SAN JORGE A",
+   "goles_local": 5,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 3,
+   "fecha": "2026-09-27",
+   "local": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+   "visitante": "RACING C.P. VALVERDEÑO A",
+   "goles_local": 1,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 3,
+   "fecha": "2026-09-27",
+   "local": "C.P. ALBURQUERQUE A",
+   "visitante": "TRUJILLANOS CLUB DE FUTBOL",
+   "goles_local": 2,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 3,
+   "fecha": "2026-09-27",
+   "local": "C.P. SANVICENTEÑO A",
+   "visitante": "C.D. VALDELACALZADA A",
+   "goles_local": 2,
+   "goles_visitante": 3
+  },
+  {
+   "jornada": 3,
+   "fecha": "2026-09-27",
+   "local": "U.D. TALAVERA A",
+   "visitante": "VALDEBOTOA C.F.",
+   "goles_local": 6,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 3,
+   "fecha": "2026-09-27",
+   "local": "A.D. OBANDINA",
+   "visitante": "A.F. HERNANDO DE SOTO A",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 4,
+   "fecha": "2026-10-04",
+   "local": "C.D. BADAJOZ B",
+   "visitante": "A.D. OBANDINA",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 4,
+   "fecha": "2026-10-04",
+   "local": "C.F. SAN JORGE A",
+   "visitante": "A.D. VILLAR DEL REY INDUSTRIAL A",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 4,
+   "fecha": "2026-10-04",
+   "local": "RACING C.P. VALVERDEÑO A",
+   "visitante": "A.D. LOBON",
+   "goles_local": 3,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 4,
+   "fecha": "2026-10-04",
+   "local": "TRUJILLANOS CLUB DE FUTBOL",
+   "visitante": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+   "goles_local": 0,
+   "goles_visitante": 5
+  },
+  {
+   "jornada": 4,
+   "fecha": "2026-10-04",
+   "local": "C.D. VALDELACALZADA A",
+   "visitante": "C.P. ALBURQUERQUE A",
+   "goles_local": 3,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 4,
+   "fecha": "2026-10-04",
+   "local": "VALDEBOTOA C.F.",
+   "visitante": "C.P. SANVICENTEÑO A",
+   "goles_local": 0,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 4,
+   "fecha": "2026-10-04",
+   "local": "A.F. HERNANDO DE SOTO A",
+   "visitante": "U.D. TALAVERA A",
+   "goles_local": null,
+   "goles_visitante": null
+  },
+  {
+   "jornada": 5,
+   "fecha": "2026-10-18",
+   "local": "C.D. BADAJOZ B",
+   "visitante": "C.F. SAN JORGE A",
+   "goles_local": 2,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 5,
+   "fecha": "2026-10-18",
+   "local": "A.D. VILLAR DEL REY INDUSTRIAL A",
+   "visitante": "RACING C.P. VALVERDEÑO A",
+   "goles_local": 2,
+   "goles_visitante": 4
+  },
+  {
+   "jornada": 5,
+   "fecha": "2026-10-18",
+   "local": "A.D. LOBON",
+   "visitante": "TRUJILLANOS CLUB DE FUTBOL",
+   "goles_local": 3,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 5,
+   "fecha": "2026-10-18",
+   "local": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+   "visitante": "C.D. VALDELACALZADA A",
+   "goles_local": 0,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 5,
+   "fecha": "2026-10-18",
+   "local": "C.P. ALBURQUERQUE A",
+   "visitante": "VALDEBOTOA C.F.",
+   "goles_local": 3,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 5,
+   "fecha": "2026-10-18",
+   "local": "C.P. SANVICENTEÑO A",
+   "visitante": "A.F. HERNANDO DE SOTO A",
+   "goles_local": 3,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 5,
+   "fecha": "2026-10-18",
+   "local": "A.D. OBANDINA",
+   "visitante": "U.D. TALAVERA A",
+   "goles_local": 0,
+   "goles_visitante": 4
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-10-25",
+   "local": "C.F. SAN JORGE A",
+   "visitante": "A.D. OBANDINA",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-10-25",
+   "local": "RACING C.P. VALVERDEÑO A",
+   "visitante": "C.D. BADAJOZ B",
+   "goles_local": 2,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-10-25",
+   "local": "TRUJILLANOS CLUB DE FUTBOL",
+   "visitante": "A.D. VILLAR DEL REY INDUSTRIAL A",
+   "goles_local": 2,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-10-25",
+   "local": "C.D. VALDELACALZADA A",
+   "visitante": "A.D. LOBON",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-10-25",
+   "local": "VALDEBOTOA C.F.",
+   "visitante": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+   "goles_local": 3,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-10-25",
+   "local": "A.F. HERNANDO DE SOTO A",
+   "visitante": "C.P. ALBURQUERQUE A",
+   "goles_local": 2,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-10-25",
+   "local": "U.D. TALAVERA A",
+   "visitante": "C.P. SANVICENTEÑO A",
+   "goles_local": 2,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 7,
+   "fecha": "2026-11-08",
+   "local": "C.F. SAN JORGE A",
+   "visitante": "RACING C.P. VALVERDEÑO A",
+   "goles_local": 0,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 7,
+   "fecha": "2026-11-08",
+   "local": "C.D. BADAJOZ B",
+   "visitante": "TRUJILLANOS CLUB DE FUTBOL",
+   "goles_local": 4,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 7,
+   "fecha": "2026-11-08",
+   "local": "A.D. VILLAR DEL REY INDUSTRIAL A",
+   "visitante": "C.D. VALDELACALZADA A",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 7,
+   "fecha": "2026-11-08",
+   "local": "A.D. LOBON",
+   "visitante": "VALDEBOTOA C.F.",
+   "goles_local": 1,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 7,
+   "fecha": "2026-11-08",
+   "local": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+   "visitante": "A.F. HERNANDO DE SOTO A",
+   "goles_local": 1,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 7,
+   "fecha": "2026-11-08",
+   "local": "C.P. ALBURQUERQUE A",
+   "visitante": "U.D. TALAVERA A",
+   "goles_local": 2,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 7,
+   "fecha": "2026-11-08",
+   "local": "A.D. OBANDINA",
+   "visitante": "C.P. SANVICENTEÑO A",
+   "goles_local": 1,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 8,
+   "fecha": "2026-11-15",
+   "local": "RACING C.P. VALVERDEÑO A",
+   "visitante": "A.D. OBANDINA",
+   "goles_local": 1,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 8,
+   "fecha": "2026-11-15",
+   "local": "TRUJILLANOS CLUB DE FUTBOL",
+   "visitante": "C.F. SAN JORGE A",
+   "goles_local": 4,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 8,
+   "fecha": "2026-11-15",
+   "local": "C.D. VALDELACALZADA A",
+   "visitante": "C.D. BADAJOZ B",
+   "goles_local": 2,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 8,
+   "fecha": "2026-11-15",
+   "local": "VALDEBOTOA C.F.",
+   "visitante": "A.D. VILLAR DEL REY INDUSTRIAL A",
+   "goles_local": 2,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 8,
+   "fecha": "2026-11-15",
+   "local": "A.F. HERNANDO DE SOTO A",
+   "visitante": "A.D. LOBON",
+   "goles_local": 3,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 8,
+   "fecha": "2026-11-15",
+   "local": "U.D. TALAVERA A",
+   "visitante": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 8,
+   "fecha": "2026-11-15",
+   "local": "C.P. SANVICENTEÑO A",
+   "visitante": "C.P. ALBURQUERQUE A",
+   "goles_local": 4,
+   "goles_visitante": 3
+  },
+  {
+   "jornada": 9,
+   "fecha": "2026-11-22",
+   "local": "RACING C.P. VALVERDEÑO A",
+   "visitante": "TRUJILLANOS CLUB DE FUTBOL",
+   "goles_local": 2,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 9,
+   "fecha": "2026-11-22",
+   "local": "C.F. SAN JORGE A",
+   "visitante": "C.D. VALDELACALZADA A",
+   "goles_local": 2,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 9,
+   "fecha": "2026-11-22",
+   "local": "C.D. BADAJOZ B",
+   "visitante": "VALDEBOTOA C.F.",
+   "goles_local": 2,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 9,
+   "fecha": "2026-11-22",
+   "local": "A.D. VILLAR DEL REY INDUSTRIAL A",
+   "visitante": "A.F. HERNANDO DE SOTO A",
+   "goles_local": 0,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 9,
+   "fecha": "2026-11-22",
+   "local": "A.D. LOBON",
+   "visitante": "U.D. TALAVERA A",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 9,
+   "fecha": "2026-11-22",
+   "local": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+   "visitante": "C.P. SANVICENTEÑO A",
+   "goles_local": 0,
+   "goles_visitante": 0
+  },
+  {
+   "jornada": 9,
+   "fecha": "2026-11-22",
+   "local": "A.D. OBANDINA",
+   "visitante": "C.P. ALBURQUERQUE A",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 10,
+   "fecha": "2026-11-29",
+   "local": "TRUJILLANOS CLUB DE FUTBOL",
+   "visitante": "A.D. OBANDINA",
+   "goles_local": 3,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 10,
+   "fecha": "2026-11-29",
+   "local": "C.D. VALDELACALZADA A",
+   "visitante": "RACING C.P. VALVERDEÑO A",
+   "goles_local": 3,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 10,
+   "fecha": "2026-11-29",
+   "local": "VALDEBOTOA C.F.",
+   "visitante": "C.F. SAN JORGE A",
+   "goles_local": 1,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 10,
+   "fecha": "2026-11-29",
+   "local": "A.F. HERNANDO DE SOTO A",
+   "visitante": "C.D. BADAJOZ B",
+   "goles_local": 0,
+   "goles_visitante": 3
+  },
+  {
+   "jornada": 10,
+   "fecha": "2026-11-29",
+   "local": "U.D. TALAVERA A",
+   "visitante": "A.D. VILLAR DEL REY INDUSTRIAL A",
+   "goles_local": 2,
+   "goles_visitante": 1
+  },
+  {
+   "jornada": 10,
+   "fecha": "2026-11-29",
+   "local": "C.P. SANVICENTEÑO A",
+   "visitante": "A.D. LOBON",
+   "goles_local": 2,
+   "goles_visitante": 2
+  },
+  {
+   "jornada": 10,
+   "fecha": "2026-11-29",
+   "local": "C.P. ALBURQUERQUE A",
+   "visitante": "SPORT CLUB LA GARROVILLA RAGT SEMILLAS A",
+   "goles_local": 1,
+   "goles_visitante": 2
+  }
+ ]
+}
