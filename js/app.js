@@ -143,6 +143,7 @@ async function iniciar() {
   if (yo) await cargarContexto();
   window.addEventListener('hashchange', pintar);
   pintar();
+  if (yo) setTimeout(() => avisosPorDefecto(), 1200);
 }
 const leerSesion = (k) => { try { return sessionStorage.getItem(k); } catch { return null; } };
 const guardarSesion = (k, v) => { try { v == null ? sessionStorage.removeItem(k) : sessionStorage.setItem(k, v); } catch {} };
@@ -194,6 +195,8 @@ function pantallaLogin(msg = '') {
       await cargarContexto();
       location.hash = '#/inicio';
       pintar();
+      _avisosRevisados = false;
+      setTimeout(() => avisosPorDefecto(), 1200);
     } catch (err) { pantallaLogin(err.message); }
   };
   $('#u').focus();
@@ -411,14 +414,46 @@ async function estadoAvisos() {
   const sub = await reg?.pushManager.getSubscription();
   return sub ? 'activo' : 'inactivo';
 }
+let _clavePush = null;
+/** Clave pública de avisos: la da el servidor (la genera él la primera vez). */
+async function clavePublicaAvisos() {
+  if (_clavePush) return _clavePush;
+  try { const r = await api.invocar('avisos', { modo: 'clave' }); if (r?.clave) _clavePush = r.clave; } catch { /* sin servidor: la de config */ }
+  return (_clavePush ||= CONFIG.VAPID_PUBLIC_KEY);
+}
 async function activarAvisos() {
   const perm = await Notification.requestPermission();
   if (perm !== 'granted') throw new Error('No has dado permiso para los avisos.');
   const reg = await navigator.serviceWorker.register('sw.js');
   await navigator.serviceWorker.ready;
-  const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64aBytes(CONFIG.VAPID_PUBLIC_KEY) });
+  const clave = b64aBytes(await clavePublicaAvisos());
+  let sub = await reg.pushManager.getSubscription();
+  const misma = sub?.options?.applicationServerKey && new Uint8Array(sub.options.applicationServerKey).every((b, i) => b === clave[i]);
+  if (sub && !misma) { await sub.unsubscribe(); sub = null; }
+  if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: clave });
   const j = sub.toJSON();
   await api.upsert('push_suscripciones', { perfil_id: yo.id, endpoint: j.endpoint, p256dh: j.keys.p256dh, auth: j.keys.auth }, 'endpoint');
+}
+/** Avisos por defecto: al entrar, se activan solos si ya hay permiso; si no, se pide una vez. */
+let _avisosRevisados = false;
+async function avisosPorDefecto() {
+  if (_avisosRevisados || api.demo || !yo) return;
+  _avisosRevisados = true;
+  if (leerLocal('bb-avisos-no') === yo.id) return;
+  const est = await estadoAvisos().catch(() => 'no-soportado');
+  if (est === 'activo' && Notification.permission === 'granted') { activarAvisos().catch(() => {}); return; } // refresca la suscripción
+  if (est === 'inactivo' && Notification.permission === 'granted') { activarAvisos().catch(() => {}); return; }
+  const preguntar = (titulo, texto, conBoton) => modal({
+    titulo, cuerpo: `<p style="margin:0">${texto}</p>`,
+    pie: `<button class="boton claro" data-luego>Ahora no</button>${conBoton ? '<button class="boton oro" data-si>Activar avisos</button>' : '<button class="boton oro" data-cerrar>Entendido</button>'}`,
+    alAbrir: (el, cerrar) => {
+      $('[data-luego]', el).onclick = () => { guardarLocal('bb-avisos-no', yo.id); cerrar(); };
+      const si = $('[data-si]', el);
+      if (si) si.onclick = async () => { si.disabled = true; try { await activarAvisos(); aviso('Avisos activados en este móvil.'); } catch (e) { aviso(e.message, true); } cerrar(); const c = $('#caja-avisos'); if (c) tarjetaAvisos(c); };
+    },
+  });
+  if (est === 'inactivo') preguntar('Activa los avisos', 'Así te sonará el móvil cuando haya un entrenamiento, una convocatoria, un documento o un comentario nuevo.', true);
+  else if (est === 'ios-instalar') preguntar('Instala la app para recibir avisos', 'En iPhone: pulsa <b>Compartir</b> (cuadrado con flecha) › <b>Añadir a pantalla de inicio</b>, y abre la app desde ese icono. Allí te pedirá activar los avisos.', false);
 }
 async function desactivarAvisos() {
   const reg = await navigator.serviceWorker.getRegistration();
@@ -438,7 +473,7 @@ async function tarjetaAvisos(cont) {
   cont.innerHTML = `<div class="tarjeta avisos-tarjeta"><div class="cab-aviso">${ICONOS.campana}<div><b>${esc(textos[0])}</b><p class="ayuda" style="margin:2px 0 0">${esc(textos[1])}</p></div></div>${textos[2] ? `<div style="margin-top:12px">${textos[2]}</div>` : ''}</div>`;
   $('[data-push]', cont)?.addEventListener('click', async (e) => {
     const on = e.target.dataset.push === 'on'; e.target.disabled = true;
-    try { await (on ? activarAvisos() : desactivarAvisos()); aviso(on ? 'Avisos activados.' : 'Avisos desactivados.'); } catch (err) { aviso(err.message, true); }
+    try { await (on ? activarAvisos() : desactivarAvisos()); guardarLocal('bb-avisos-no', on ? '' : yo.id); aviso(on ? 'Avisos activados.' : 'Avisos desactivados.'); } catch (err) { aviso(err.message, true); }
     tarjetaAvisos(cont);
   });
 }
