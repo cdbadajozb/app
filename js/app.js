@@ -1,8 +1,8 @@
 // =====================================================================
 //  C.D. Badajoz · App del club (v3)
 // =====================================================================
-import { CONFIG } from './config.js';
-import { crearApi, usuarioValido } from './datos.js';
+import { CONFIG } from './config.js?v=3';
+import { crearApi, usuarioValido } from './datos.js?v=3';
 import * as E from './estadisticas.js';
 import { leerActaPdf } from './acta_pdf.js';
 
@@ -453,6 +453,8 @@ async function avisosPorDefecto() {
     },
   });
   if (est === 'inactivo') preguntar('Activa los avisos', 'Así te sonará el móvil cuando haya un entrenamiento, una convocatoria, un documento o un comentario nuevo.', true);
+  else if (est === 'no-soportado' && esIOS()) preguntar('Actualiza el iPhone para recibir avisos', 'Tu iPhone no permite avisos de esta app. Necesita <b>iOS 16.4 o superior</b> (Ajustes › General › Actualización de software). Después abre la app desde su icono.', false);
+  else if (est === 'bloqueado') preguntar('Avisos bloqueados', esIOS() ? 'Están desactivados para esta app. Actívalos en <b>Ajustes › Notificaciones › C.D. Badajoz</b>.' : 'Están bloqueados para esta web. Actívalos en el candado de la barra de direcciones › <b>Notificaciones › Permitir</b>.', false);
   else if (est === 'ios-instalar') preguntar('Instala la app para recibir avisos', 'En iPhone: pulsa <b>Compartir</b> (cuadrado con flecha) › <b>Añadir a pantalla de inicio</b>, y abre la app desde ese icono. Allí te pedirá activar los avisos.', false);
 }
 async function desactivarAvisos() {
